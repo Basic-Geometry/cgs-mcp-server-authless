@@ -10,6 +10,7 @@ self.addEventListener('install', (event) => {
         'sphereAndCone.jpeg',
         'trigonometry.png',
         'sphereSurface.jpeg',
+        'ancientSphereVolume.png',
         'polygon.png',
         'circleSegment.png',
         'cone.jpeg',
